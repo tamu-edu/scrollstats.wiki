@@ -64,7 +64,7 @@ $ git tag -a <version_number> -m "short message"
 $ git push origin <version_number>
 ```
  - this will NOT create a new commit, it will only push the tag
- - check readthedocs the [latest](https://scrollstats.readthedocs.io/en/latest/), [stable](https://scrollstats.readthedocs.io/en/stable/) versions should both have the correct version number
+ - check readthedocs.org; the [latest](https://scrollstats.readthedocs.io/en/latest/) and [stable](https://scrollstats.readthedocs.io/en/stable/) versions should both have the correct version number
 
 14. GITHUB: [Create a new release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) using the GitHub UI referencing the tag
  - title: <version_number>
