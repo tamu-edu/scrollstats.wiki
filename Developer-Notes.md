@@ -14,6 +14,11 @@ These spurs drastically diverted the trajectory of the migration pathway algorit
 
 Pruning of the spurs did significantly improve the performance of the migration pathway algorithm, however we still found that the resulting transects would veer off-course and/or fail to reach much depth into the floodplain relative to the manually created ridge lines. 
 
+<img width="549" height="367" alt="image" src="https://github.com/user-attachments/assets/730a8f26-d5b1-4b23-8a8c-f863e4aa8800" />
+
+
+*Transects generated using skeletonized ridges fail to reach the back of the floodplain*
+
 However, even if the spurs were not an issue, this method also faces a significant limitation in that it cannot connect ridge areas that were once connected but have since been split by cross-cutting drainage. 
 
 <img width="313" height="249" alt="image" src="https://github.com/user-attachments/assets/b3b0c1a7-d7ac-46d3-89ac-ddc3e6a3a1fa" />
