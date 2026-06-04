@@ -70,6 +70,8 @@ $ git push origin <version_number>
  - title: <version_number>
  - body: use [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes#creating-automatically-generated-release-notes-for-a-new-release) and add additional info if desired
 
-15. Once the release is created, [cd.yml](https://github.com/tamu-edu/scrollstats/blob/main/.github/workflows/cd.yml) should execute fully and push the new version to [pypi](https://pypi.org/search/?q=scrollstats)
- - [conda-forge](https://github.com/conda-forge/scrollstats-feedstock) will then automatically detect the new version on pypi and generate its own builds after a couple hours
- - if the dependencies changed in the new version, you will have to [update the recipe](https://github.com/tamu-edu/scrollstats/wiki/Updating-ScrollStats-on-conda%E2%80%90forge) on conda-forge 
+15. PYPI: Once the release is created, [cd.yml](https://github.com/tamu-edu/scrollstats/blob/main/.github/workflows/cd.yml) should execute fully and push the new version to [pypi](https://pypi.org/search/?q=scrollstats)
+
+16. CONDA-FORGE: [conda-forge](https://github.com/conda-forge/scrollstats-feedstock) will then automatically detect the new version on pypi after a couple hours and generate a PR to update the recipe; merge this PR
+ - once merged, the conda-forge CI will build the new version (~6hr cycle) and make it installable
+ - if the dependencies changed in the new version, you will have to [update the recipe](https://github.com/tamu-edu/scrollstats/wiki/Updating-ScrollStats-on-conda%E2%80%90forge) manually on the feedstock repo
