@@ -71,4 +71,5 @@ $ git push origin <version_number>
  - body: use [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes#creating-automatically-generated-release-notes-for-a-new-release) and add additional info if desired
 
 15. Once the release is created, [cd.yml](https://github.com/tamu-edu/scrollstats/blob/main/.github/workflows/cd.yml) should execute fully and push the new version to [pypi](https://pypi.org/search/?q=scrollstats)
-
+ - [conda-forge](https://github.com/conda-forge/scrollstats-feedstock) will then automatically detect the new version on pypi and generate its own builds after a couple hours
+ - if the dependencies changed in the new version, you will have to [update the recipe](https://github.com/tamu-edu/scrollstats/wiki/Updating-ScrollStats-on-conda%E2%80%90forge) on conda-forge 
